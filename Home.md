@@ -1,3 +1,3 @@
-du -sch .[!.]* * | sort -h
-date +%F
-rsync --bwlimit=(kb/second) source dest
+`du -sch .[!.]* * | sort -h`
+`date +%F`
+`rsync --bwlimit=(kb/second) source dest`
